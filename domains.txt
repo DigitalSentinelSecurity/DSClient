@@ -518,6 +518,7 @@ external-api.mediabilling.kinopoisk.ru
 external-api.plus.kinopoisk.ru
 ext-api.max.ru
 ext-bots.max.ru
+f6.security
 fairplay-proxy.ott.yandex.ru
 fastvps.ru
 favicon.yandex.com
@@ -1217,6 +1218,7 @@ speller.yandex.net
 sphere.mail.ru
 sport.mail.ru
 sportmail.ru
+sportmaster.ru
 spvb.ru
 ssb.msk.ru
 sso.auto.ru

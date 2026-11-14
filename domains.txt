@@ -246,6 +246,7 @@ avito.ru
 avito.st
 avtodor-tr.ru
 avtoto.ru
+avtovaz.ru
 aw.mail.ru
 away.cs7777.vk.ru
 away.tau.vk.ru
@@ -305,12 +306,14 @@ browser.mail.ru
 browser.yandex.com
 browser.yandex.ru
 bryansk.ru
+bs.serving-sys.com
 burgerking.ru
 buryatia.ru
 business.max.ru
 business.vk.ru
 cabconnect.org
 calendar.mail.ru
+calltouch.ru
 candidate.gosuslugi.ru
 capsula.mail.ru
 cargo.rzd.ru
@@ -416,6 +419,7 @@ cups.mail.ru
 cups.online
 cybersport.ru
 da.biz.mail.ru
+dadata.ru
 dagestan.ru
 dahl.su
 dahlmessenger.com
@@ -763,14 +767,17 @@ kurgan.ru
 kursk.ru
 kz.mcs.mail.ru
 la.mail.ru
+lada-sport.ru
 lada.ru
 lady.mail.ru
 lamoda.ru
 landing.mail.ru
 lavka.yandex.ru
+ldxcvz.ru
 le.tbank.ru
 lead-pro2023.online
 learning.ozon.ru
+lecar.ru
 legal.max.ru
 legenda.mail.ru
 legendofheroes.mail.ru
@@ -840,6 +847,7 @@ mediafeeds.yandex.com
 mediafeeds.yandex.ru
 media-golos.mail.ru
 mediapro.mail.ru
+mediatoday.ru
 mediumquality.ru
 medsi.ru
 medtrum.eu
@@ -1100,6 +1108,7 @@ ren.tv
 reseach.mail.ru
 res-nsdi.ru
 reso.ru
+restart.auto
 rev.mail.ru
 rg.ru
 ria.ru
@@ -1559,6 +1568,7 @@ uvtaero.ru
 uxfeedback.ru
 uxfeedback.yandex.ru
 uxfeedback-cdn.s3.yandex.net
+vaz.ru
 vedomosti.ru
 vgtrk.ru
 victoria-group.ru
@@ -1827,6 +1837,7 @@ youla.ru
 youla-web-static.mrgcdn.ru
 yuzhno-sakhalinsk.ru
 zarplata.ru
+zcdn.ru
 zdrav10.ru
 zen.yandex.com
 zen.yandex.net

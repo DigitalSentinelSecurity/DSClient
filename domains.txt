@@ -431,6 +431,7 @@ dating.ok.ru
 dbankcloud.ru
 dbo-dengi.online
 delimobil.ru
+delin.ru
 dellin.ru
 deg.gosuslugi.ru
 deti.mail.ru
@@ -514,6 +515,7 @@ esforce.com
 esforce.ru
 esia.gosuslugi.ru
 et.mail.ru
+etpgpb.ru
 evotor.ru
 ewisdom.us.kg
 exist.ru
@@ -861,6 +863,7 @@ meteum.ai
 mgfoms.ru
 microapps.kinopoisk.ru
 mil.ru
+mindbox.ru
 miniapps.max.ru
 miniapp.internal.myteam.mail.ru
 minigames.mail.ru
@@ -1193,6 +1196,7 @@ securepay.ozon.ru
 security.mail.ru
 selkombank.ru
 seller.ozon.ru
+sendsay.ru
 service.amigo.mail.ru
 sev.ru
 sevastopol.ru

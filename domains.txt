@@ -312,6 +312,7 @@ buryatia.ru
 business.max.ru
 business.vk.ru
 cabconnect.org
+cabinet-web-service.com
 calendar.mail.ru
 calltouch.ru
 candidate.gosuslugi.ru
@@ -461,6 +462,7 @@ dobro.mail.ru
 doc.mail.ru
 dodois.io
 dodopizza.ru
+dolyame.ru
 dom.gosuslugi.ru
 dom.mail.ru
 dom.ru
@@ -508,6 +510,7 @@ enterprise.api-maps.yandex.ru
 epgu.gosuslugi.ru
 epicevents.gg
 epp.genproc.gov.ru
+era-invest.ru
 ertelecom.ru
 esa-res.online.sberbank.ru
 esc.predict.mail.ru
@@ -980,6 +983,7 @@ omsk.ru
 oneclick-payment.kinopoisk.ru
 onelya.ru
 oneme.ru
+online-service-account.com
 online.metro-cc.ru
 online.sberbank.ru
 open.ru
@@ -1049,6 +1053,7 @@ pervye.ru
 pesc.ru
 petrovich.ru
 pets.mail.ru
+phoenix-ca.ru
 pic.rutubelist.ru
 pikabu.ru
 pixonic.com
@@ -1198,6 +1203,7 @@ security.mail.ru
 selkombank.ru
 seller.ozon.ru
 sendsay.ru
+service-account-online.com
 service.amigo.mail.ru
 sev.ru
 sevastopol.ru
@@ -1464,6 +1470,16 @@ surveys.yandex.ru
 svoy.academy
 sync.browser.yandex.net
 sys.refocus.ru
+t-bank-app.ru
+t-bank-app.su
+t-bank.ru
+t-capital-funds.ru
+t-crypto.by
+t-j.ru
+t-static.ru
+t-tech.team
+t-technologies.ru
+t-travel.ru
 t2.ru
 tagbank.ru
 talantix.ru
@@ -1508,8 +1524,13 @@ tiles.maps.mail.ru
 timeweb.cloud
 timeweb.com
 tinkoff-api.ru
+tinkoff-group.com
 tinkoff.ru
 tinkoffbank.ru
+tinkoffinsurance.ru
+tinkoffjournal.ru
+tinsurance.ru
+tinsurancefuture.ru
 tips.tips
 tmgame.mail.ru
 tnt-online.ru
@@ -1688,6 +1709,8 @@ wbbasket.net
 wbbasket.ru
 wbpay.ru
 wbstatic.net
+web-cabinet-online.com
+web-cabinet-service.com
 web.max.ru
 webagent.mail.ru
 weblink.predict.mail.ru

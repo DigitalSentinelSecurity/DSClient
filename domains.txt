@@ -800,6 +800,7 @@ list.ru
 live.ok.ru
 livehh.ru
 lk.gosuslugi.ru
+lmcdn.ru
 lmru.tech
 loa.mail.ru
 log.strm.yandex.ru
@@ -1476,6 +1477,8 @@ t-bank.ru
 t-capital-funds.ru
 t-crypto.by
 t-j.ru
+t-pulse.ru
+t-static-wv.ru
 t-static.ru
 t-tech.team
 t-technologies.ru
@@ -1533,6 +1536,7 @@ tinsurance.ru
 tinsurancefuture.ru
 tips.tips
 tmgame.mail.ru
+tmiaf.ru
 tnt-online.ru
 tochka.com
 tochka-tech.com

@@ -507,6 +507,7 @@ emex.ru
 emias.info
 emias.mos.ru
 enterprise.api-maps.yandex.ru
+envybox.io
 epgu.gosuslugi.ru
 epicevents.gg
 epp.genproc.gov.ru
@@ -1072,6 +1073,7 @@ pogoda.mail.ru
 pokerist.mail.ru
 polis.mail.ru
 pos.gosuslugi.ru
+potok.io
 pp.mail.ru
 pptest.userapi.com
 predict.mail.ru
@@ -1177,6 +1179,7 @@ sales.mail.ru
 samara.ru
 samokat.ru
 sangels.mail.ru
+sapiens.expert
 saratov.ru
 sba.yandex.com
 sba.yandex.net
@@ -1486,10 +1489,15 @@ t-travel.ru
 t2.ru
 tagbank.ru
 talantix.ru
+talenttech.ru
 tambov.ru
 tamtam.chat
 tamtam.ok.ru
 tanki.su
+taplink.at
+taplink.cc
+taplink.ru
+taplink.st
 tarantool.io
 tarantoolplus.ru
 tass.ru

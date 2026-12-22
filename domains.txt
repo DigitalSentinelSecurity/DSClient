@@ -607,6 +607,7 @@ geo-apart.predict.mail.ru
 geps.gosuslugi.ru
 gibdd.mail.ru
 gismeteo.ru
+gnivc.ru
 go.mail.ru
 go.max.ru
 gogettaxi.org

@@ -921,6 +921,7 @@ mediafeeds.yandex.ru
 media-golos.mail.ru
 mediapro.mail.ru
 mediatoday.ru
+mediavitrina.ru
 mediumquality.ru
 medsi.ru
 medtrum.eu
@@ -1033,6 +1034,7 @@ notes.mail.ru
 nov.ru
 novorossiya.gosuslugi.ru
 novosibirsk.ru
+nowdrm.ru
 nsk.ru
 nslnr.su
 nso.ru
